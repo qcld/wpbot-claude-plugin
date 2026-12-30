@@ -1,0 +1,16 @@
+{
+  "name": "wpbot",
+  "displayName": "WPBot: AI Chatbot & Live Chat for WordPress",
+  "version": "1.0.0",
+  "description": "Run WPBot, the AI chatbot, live chat and help center for WordPress, from Claude: weekly check-up, answers to open questions, leads, live chats, help articles, SEO and WooCommerce product texts.",
+  "author": {
+    "name": "QuantumCloud",
+    "email": "hello@wpbot.pro",
+    "url": "https://www.wpbot.pro/"
+  },
+  "privacyPolicyUrl": "https://www.wpbot.pro/wpbot-connect-privacy/",
+  "homepage": "https://www.wpbot.pro/mcp/",
+  "repository": "https://github.com/qcld/wpbot-claude-plugin",
+  "license": "MIT",
+  "keywords": ["wordpress", "chatbot", "live chat", "woocommerce", "help center", "leads", "seo", "customer support"]
+}
