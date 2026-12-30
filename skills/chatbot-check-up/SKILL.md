@@ -11,7 +11,7 @@ Give the website's owner one short report they can act on.
 
 1. Take the period from the request. Without one, use the last 7 days.
 2. Read the figures with `chatbot_get_stats` for twice the period, so that the days before can be compared. Add up the days of each half yourself. If the site gives only the period, say that there is nothing to compare with.
-3. Read `chatbot_list_knowledge_gaps` (most asked first) and `chatbot_list_leads` with `handled: false`.
+3. Read `chatbot_list_knowledge_gaps` (most asked first) and `chatbot_list_leads` with `handled: "no"`.
 4. For "what do people talk about", read `chatbot_list_sessions` and group the first questions into a few topics. Open single conversations with `chatbot_get_conversation` only when a number needs explaining.
 5. Read `chatbot_get_settings` only when something looks wrong, for example many unanswered questions while the knowledge base is off.
 
