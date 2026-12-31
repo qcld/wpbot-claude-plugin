@@ -8,7 +8,11 @@
     "email": "hello@wpbot.pro",
     "url": "https://www.wpbot.pro/"
   },
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.wpbot.pro/help/mcp-overview/",
+  "supportUrl": "https://www.wpbot.pro/support/",
   "privacyPolicyUrl": "https://www.wpbot.pro/wpbot-connect-privacy/",
+  "termsOfServiceUrl": "https://www.wpbot.pro/wpbot-connect-terms/",
   "homepage": "https://www.wpbot.pro/mcp/",
   "repository": "https://github.com/qcld/wpbot-claude-plugin",
   "license": "MIT",
